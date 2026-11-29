@@ -2,6 +2,9 @@ Revision history for Dolomon
 
 0.3.0  ????-??-??
 
+0.2.4  2026-11-29
+	- 🔒️ — Fix dependency security issue UPDATE ASAP!
+
 0.2.3  2020-10-29
 	- 🌐 Fix bad english sentence (thx Balázs Meskó for noticing)
 	- 🌐 Update translations
