@@ -6,7 +6,7 @@ requires 'Mojolicious::Plugin::PgURLHelper';
 requires 'Mojolicious::Plugin::StaticCache';
 requires 'Mojolicious::Plugin::Mail';
 requires 'Mojolicious::Plugin::CoverDb';
-requires 'Mojolicious::Plugin::FiatTux::Helpers', '== 0.12', url => 'https://framagit.org/fiat-tux/mojolicious/fiat-tux/mojolicious-plugin-fiattux-helpers/-/archive/0.12/mojolicious-plugin-fiattux-helpers-0.12.tar.gz';
+requires 'Mojolicious::Plugin::FiatTux::Helpers', '== 0.13', url => 'https://framagit.org/fiat-tux/mojolicious/fiat-tux/mojolicious-plugin-fiattux-helpers/-/archive/0.13/mojolicious-plugin-fiattux-helpers-0.13.tar.gz';
 requires 'Mojo::Pg';
 requires 'Minion';
 requires 'Net::LDAP';
